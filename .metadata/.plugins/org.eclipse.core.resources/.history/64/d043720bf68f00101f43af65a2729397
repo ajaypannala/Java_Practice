@@ -1,0 +1,18 @@
+package Pack1;
+
+public class BankAccount {
+	 long accountnumber = 12345678;
+	 String accountholder = "Ajaykumar";
+	double balance = 500.0;
+	
+
+	public static void main(String[] args) {
+		BankAccount B = new BankAccount();
+		System.out.println(B.balance);
+		System.out.println(B.accountnumber);
+		System.out.println(B.accountholder );
+		// TODO Auto-generated method stub
+
+	}
+
+}

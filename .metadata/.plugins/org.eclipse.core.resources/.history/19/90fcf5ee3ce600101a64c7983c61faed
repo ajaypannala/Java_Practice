@@ -1,0 +1,29 @@
+package Practice1;
+
+public class LinkedList {
+	static class Node{
+		int data;
+		Node next;
+	
+	Node(int data){
+		this.data=data;
+		this.next=null;
+	}
+	Node head;
+	public void InsetAtBeggining(int data) {
+		Node newNode=new Node(data);
+		newNode.next=head;
+		head=newNode;
+		
+	}
+	public void display() {
+		Node temp=head;
+		while(temp!=null) {
+			System.out.println(temp.data+" ");
+			temp=temp.next;
+		}
+	}
+	
+	}
+
+}

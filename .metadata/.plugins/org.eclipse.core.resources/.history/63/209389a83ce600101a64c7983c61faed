@@ -1,0 +1,16 @@
+package Practice1;
+
+public class LL {
+
+	public static void main(String[] args) {
+		LinkedList list=new LinkedList();
+		list.InsetAtBeggining(10);
+		list.InsetAtBeggining(20);
+		list.InsetAtBeggining(30);
+		list.InsetAtBeggining(40);
+		list.display();
+		// TODO Auto-generated method stub
+
+	}
+
+}
